@@ -41,3 +41,4 @@ go build --tags "sqlite_icu sqlite_json1 sqlite_fts5 sqlite_secure_delete"
 | Secure Delete (FAST) | sqlite_secure_delete_fast | For more information see [PRAGMA secure_delete](https://www.sqlite.org/pragma.html#pragma_secure_delete) |
 | Tracing / Debug | sqlite_trace | Activate trace functions |
 | User Authentication | sqlite_userauth | SQLite User Authentication see [User Authentication](#user-authentication) for more information. |
+| Virtual Table | sqlite_vtable | SQLite Virtual Table for more information see [SQLite VTab](https://www.sqlite.org/vtab.html) |
