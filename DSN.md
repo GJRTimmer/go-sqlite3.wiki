@@ -68,7 +68,7 @@ In version `2.0.0` the names of the DSN keys changed. This table contains the co
 | _ignore_check_constraints | ignore_check_constraints |
 | _journal_mode | journal_mode |
 | _journal | journal |
-| _loc | tz |
+| _loc | tz, timezone |
 | _locking_mode | locking_mode |
 | _locking | locking |
 | _query_only | query_only |
@@ -290,7 +290,7 @@ Default: `NORMAL`
 
 ## Timezone
 
-Key: `tz`, `timezone`, `loc`
+Key: `tz`, `timezone`
 
 | Values | Description |
 |--------|-------------|
