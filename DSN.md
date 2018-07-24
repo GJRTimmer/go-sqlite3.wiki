@@ -23,6 +23,7 @@ A boolean value can be one of:
 * [Busy Timeout](#busy-timeout)
 * [Case Sensitive LIKE](#case-sensitive-like)
 * [Defer Foreing Keys](#defer-foreign-keys)
+* [Encryption](#encryption)
 * [Foreign Keys](#foreign-keys)
 * [Ignore CHECK Contraints](#ignore-check-constraints)
 * [Journal Mode](#journal-mode)
@@ -119,6 +120,18 @@ For more information see [PRAGMA defer_foreign_keys](https://www.sqlite.org/prag
 Key: `defer_foreign_keys`, `defer_fk`
 
 Value: [boolean](#boolean-values)
+
+[Back to Options](#options)
+
+## Encryption
+
+In order the use full database encryption. The Go-SQLite3 package has to be compiled with `sqlite_codec`.
+
+Key: `key`
+
+Value: `<cipher>:<cipher options>:key`
+
+For more information see [[Encryption|Encryption]].
 
 [Back to Options](#options)
 

@@ -22,6 +22,7 @@
   - [[DSN / Connection String|DSN]]
   - [[Config|Config]]
   - [[Crypt Encoders|Crypt-Encoder]]
-- [[User Authentication|USer-Authentication]]
+- [[User Authentication|User-Authentication]]
+- [[Encryption|Encryption]]
 - [[Extensions|Extensions]]
 - [[FAQ (Frequently Asked Questions)|FAQ]]
